@@ -1,0 +1,78 @@
+/**
+ * DESIGN SYSTEM — UFPE Platform
+ * Tokens de cor, tipografia e espaçamento alinhados à identidade UFPE
+ * e à estética de plataformas modernas (Notion, Linear, Apple).
+ */
+
+:root {
+  /* ========== CORES PRIMÁRIAS (Bordeaux UFPE) ========== */
+  --color-primary: #990000;
+  --color-primary-hover: #b32d2d;
+  --color-primary-light: rgba(153, 0, 0, 0.15);
+  --color-primary-glow: rgba(153, 0, 0, 0.35);
+
+  /* ========== TEMA ESCURO (padrão) ========== */
+  --color-background: #0a0a0b;
+  --color-surface: #141416;
+  --color-surface-elevated: #1c1c1f;
+  --color-border: #2d2d32;
+  --color-border-subtle: #252528;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a1a1aa;
+  --color-text-tertiary: #71717a;
+}
+
+[data-theme="light"] {
+  --color-background: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #ffffff;
+  --color-border: #e4e4e7;
+  --color-border-subtle: #f4f4f5;
+  --color-text-primary: #18181b;
+  --color-text-secondary: #52525b;
+  --color-text-tertiary: #71717a;
+}
+
+/* ========== TIPOGRAFIA ========== */
+:root {
+  --font-ufpe: "Trebuchet MS", Trebuchet, sans-serif;
+
+  /* Hierarquia de tamanhos */
+  --text-display: 2.5rem;
+  --text-section-title: 1.5rem;
+  --text-card-title: 1.125rem;
+  --text-body: 1rem;
+  --text-secondary: 0.9375rem;
+  --text-label: 0.8125rem;
+
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+/* ========== ESPAÇAMENTO (escala 4px) ========== */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+}
+
+/* ========== SOMBRAS E EFEITOS ========== */
+:root {
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --shadow-glow: 0 0 20px var(--color-primary-glow);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.12);
+  --blur-panel: 12px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --transition-smooth: 200ms ease;
+  --transition-hover: 150ms ease;
+}

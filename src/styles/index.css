@@ -1,0 +1,44 @@
+/**
+ * Estilos globais da Plataforma UFPE
+ * Importa tokens e aplica reset + base.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './design-tokens.css';
+
+@layer base {
+  html {
+    font-family: var(--font-ufpe);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    transition: background-color var(--transition-smooth), color var(--transition-smooth);
+  }
+
+  /* Transições suaves de página */
+  #root {
+    min-height: 100vh;
+  }
+}
+
+/* Utilitário para glassmorphism sutil */
+@layer utilities {
+  .glass-panel {
+    background: color-mix(in srgb, var(--color-surface) 85%, transparent);
+    backdrop-filter: blur(var(--blur-panel));
+    -webkit-backdrop-filter: blur(var(--blur-panel));
+  }
+
+  .glow-primary:hover {
+    box-shadow: var(--shadow-glow);
+  }
+}
